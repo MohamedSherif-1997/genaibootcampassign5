@@ -1,0 +1,17 @@
+{
+  "name": "genaibootcampassign5",
+  "version": "1.0.0",
+  "description": "MCP Code Review Assistant - JavaScript implementation",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "node --test tests/test.js"
+  },
+  "keywords": ["mcp", "code-review", "github"],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "dotenv": "^16.0.0",
+    "zod": "^3.23.0"
+  }
+}
