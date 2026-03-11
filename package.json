@@ -5,6 +5,7 @@
   "type": "module",
   "main": "server.js",
   "scripts": {
+    "build": "echo 'No build step needed for this assignment'",
     "test": "node --test tests/test.js"
   },
   "keywords": ["mcp", "code-review", "github"],
